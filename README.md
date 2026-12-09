@@ -3,6 +3,10 @@
 </div>
 
 <div align="center">
+  <img src="assets/typing.svg?v=1" alt="Android developer" height="32"/>
+</div>
+
+<div align="center">
 
 <a href="https://hi.iamzico.com/learn"><img alt="Learn zico" src="https://img.shields.io/badge/Learn%20zico-iamzico.com-58a6ff?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
 <a href="https://pypi.org/user/zico.ra/"><img alt="PyPI" src="https://img.shields.io/badge/PyPI-zico.ra-3776AB?style=for-the-badge&logo=pypi&logoColor=white"/></a>
