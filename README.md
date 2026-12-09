@@ -2,10 +2,6 @@
   <img src="assets/card.png" alt="Zico, developer in Cairo" width="100%"/>
 </p>
 
-<p align="center">
-  <img src="assets/chibis.svg" alt="Anime characters" width="440"/>
-</p>
-
 ```console
 zico@cairo:~$ whoami
 zico, developer, Cairo
