@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/card.png" alt="Zico, developer  Cairo" width="100%"/>
+  <img src="assets/card.png" alt="Zico, developer, Cairo" width="100%"/>
 </div>
 
 <div align="center">
@@ -12,6 +12,7 @@
 <a href="https://pypi.org/user/zico.ra/"><img alt="PyPI" src="https://img.shields.io/badge/PyPI-zico.ra-3776AB?style=for-the-badge&logo=pypi&logoColor=white"/></a>
 <a href="https://www.youtube.com/@iam-zico"><img alt="YouTube" src="https://img.shields.io/badge/YouTube-iam--zico-FF0000?style=for-the-badge&logo=youtube&logoColor=white"/></a>
 <a href="https://github.com/Devzico/mighter"><img alt="Mighter" src="https://img.shields.io/badge/Mighter-24%20stages-7ee787?style=for-the-badge&logo=android&logoColor=black"/></a>
+<a href="https://devzico.github.io/mighter/"><img alt="Mighter for PC" src="https://img.shields.io/badge/Mighter-PC%20version-58a6ff?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
 
 </div>
 
@@ -42,7 +43,7 @@ keep working when the network is gone.
 | :-- | :-- | :-- |
 | **Refiq AI** | A floating screen share voice assistant with its own browser, in Arabic | On my phone |
 | **Refiq PDF** | A PDF viewer and editor built around Arabic text and fonts | On my phone |
-| **[Mighter](https://github.com/Devzico/mighter)** | A 24 stage Arabic platformer: 4 characters with perks and levels, hidden coins, endless mode | Open source |
+| **[Mighter](https://github.com/Devzico/mighter)** | A 24 stage Arabic platformer: 4 characters with perks and levels, hidden coins, endless mode. [Play on PC](https://devzico.github.io/mighter/) | Open source |
 | **Ciraft** | A voxel sandbox you can build in and fly around | In progress |
 
 <div align="center">
@@ -64,5 +65,5 @@ keep working when the network is gone.
 </div>
 
 <div align="center">
-  <sub> Cairo Egypt · building in the open</sub>
+  <sub>Cairo, Egypt · building in the open</sub>
 </div>
