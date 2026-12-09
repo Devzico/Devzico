@@ -12,7 +12,7 @@
 </div>
 
 <div align="center">
-  <img src="assets/panel-fire.svg" alt="" height="170"/>
+  <img src="assets/char-fire.svg" alt="" height="170"/>
 </div>
 
 ```console
@@ -42,7 +42,7 @@ keep working when the network is gone.
 | **Ciraft** | A voxel sandbox you can build in and fly around | In progress |
 
 <div align="center">
-  <img src="assets/panel-hacker.svg" alt="" height="170"/>
+  <img src="assets/char-hacker.svg" alt="" height="170"/>
 </div>
 
 ### Languages and tools
