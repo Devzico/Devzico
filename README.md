@@ -3,10 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/char-1.png" alt="" width="140"/>
-  <img src="assets/char-2.png" alt="" width="140"/>
-  <img src="assets/char-3.png" alt="" width="140"/>
-  <img src="assets/char-4.png" alt="" width="140"/>
+  <img src="assets/fig-fire.svg" alt="" width="110"/>
 </p>
 
 ```console
@@ -44,6 +41,10 @@ when the network is gone.
 
 ---
 
+<p align="center">
+  <img src="assets/fig-glasses.svg" alt="" width="95"/>
+</p>
+
 ### What I am building
 
 | Project | What it is | Stack |
@@ -54,6 +55,10 @@ when the network is gone.
 | **Ciraft** | A voxel sandbox you can build in and fly around | Java, Android |
 
 ---
+
+<p align="center">
+  <img src="assets/fig-hacker.svg" alt="" width="115"/>
+</p>
 
 <p align="center">
   <a href="https://hi.iamzico.com/learn"><img alt="Learn zico" src="https://img.shields.io/badge/Learn%20zico-iamzico.com-58a6ff?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
@@ -68,3 +73,8 @@ when the network is gone.
   <img alt="Stars on Mighter" src="https://img.shields.io/github/stars/Devzico/mighter?label=Stars&style=for-the-badge&color=7ee787"/>
   <img alt="Last commit" src="https://img.shields.io/github/last-commit/Devzico/mighter?label=Last%20commit&style=for-the-badge&color=a371f7"/>
 </p>
+
+<p align="center">
+  <img src="assets/fig-knife.svg" alt="" width="95"/>
+</p>
+
