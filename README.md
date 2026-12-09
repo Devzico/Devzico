@@ -49,10 +49,6 @@ when the network is gone.
 ---
 
 <p align="center">
-  <img src="assets/panels.png" alt="Manga panels" width="70%"/>
-</p>
-
-<p align="center">
   <a href="https://github.com/Devzico"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-Devzico-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
   <a href="https://www.youtube.com/@iam-zico"><img alt="YouTube" src="https://img.shields.io/badge/YouTube-iam--zico-FF0000?style=for-the-badge&logo=youtube&logoColor=white"/></a>
   <a href="https://github.com/Devzico/mighter"><img alt="Mighter" src="https://img.shields.io/badge/Mighter-24%20stages-7ee787?style=for-the-badge&logo=android&logoColor=black"/></a>
