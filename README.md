@@ -1,11 +1,5 @@
 <p align="center">
-  <img src="assets/banner.png" alt="Zico, Android developer" width="100%"/>
-</p>
-
-<p align="center">
-  <a href="https://github.com/Devzico"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-Devzico-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-  <a href="https://www.youtube.com/@iam-zico"><img alt="YouTube" src="https://img.shields.io/badge/YouTube-iam--zico-FF0000?style=for-the-badge&logo=youtube&logoColor=white"/></a>
-  <a href="https://github.com/Devzico/mighter"><img alt="Mighter" src="https://img.shields.io/badge/Mighter-24%20stages-7ee787?style=for-the-badge&logo=android&logoColor=black"/></a>
+  <img src="assets/card.png" alt="Zico, developer in Cairo" width="100%"/>
 </p>
 
 ```console
@@ -53,6 +47,16 @@ when the network is gone.
 | **Ciraft** | A voxel sandbox you can build in and fly around | Java, Android |
 
 ---
+
+<p align="center">
+  <img src="assets/panels.png" alt="Manga panels" width="70%"/>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Devzico"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-Devzico-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+  <a href="https://www.youtube.com/@iam-zico"><img alt="YouTube" src="https://img.shields.io/badge/YouTube-iam--zico-FF0000?style=for-the-badge&logo=youtube&logoColor=white"/></a>
+  <a href="https://github.com/Devzico/mighter"><img alt="Mighter" src="https://img.shields.io/badge/Mighter-24%20stages-7ee787?style=for-the-badge&logo=android&logoColor=black"/></a>
+</p>
 
 <p align="center">
   <img alt="Followers" src="https://img.shields.io/github/followers/Devzico?label=Followers&style=for-the-badge&color=58a6ff"/>
