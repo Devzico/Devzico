@@ -10,15 +10,36 @@
 
 ```console
 zico@cairo:~$ whoami
-zico, Android developer, Cairo
+zico, developer, Cairo
+
+zico@cairo:~$ cat stack.txt
+Java  Python  JavaScript  Node.js  Kotlin  Android  SQL
 
 zico@cairo:~$ ls ~/projects
 refiq-ai   refiq-pdf   mighter   ciraft
 
 zico@cairo:~$ cat about.md
-I build Android apps for my own phone, then keep going until they feel finished:
-Arabic first, no clutter, no emoji, and everything still works when the network is gone.
+I build Android apps for my own phone, and whatever else the idea needs.
+Java in the app, Python and Node.js on the side, and everything still works
+when the network is gone.
 ```
+
+---
+
+### Languages and tools
+
+<p>
+  <img alt="Java" src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
+  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+  <img alt="Node.js" src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
+  <img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white"/>
+  <img alt="Android" src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white"/>
+  <img alt="Gradle" src="https://img.shields.io/badge/Gradle-02303A?style=for-the-badge&logo=gradle&logoColor=white"/>
+  <img alt="SQLite" src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white"/>
+  <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+  <img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
+</p>
 
 ---
 
@@ -30,20 +51,6 @@ Arabic first, no clutter, no emoji, and everything still works when the network 
 | **Refiq PDF** | A PDF viewer and editor built around Arabic text and fonts | Java, Android |
 | **[Mighter](https://github.com/Devzico/mighter)** | A 24 stage Arabic platformer: 4 characters with perks and levels, hidden coins, endless mode | Java, Android |
 | **Ciraft** | A voxel sandbox you can build in and fly around | Java, Android |
-
----
-
-### Tools I work with
-
-<p>
-  <img alt="Android" src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white"/>
-  <img alt="Java" src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
-  <img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white"/>
-  <img alt="Gradle" src="https://img.shields.io/badge/Gradle-02303A?style=for-the-badge&logo=gradle&logoColor=white"/>
-  <img alt="SQLite" src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white"/>
-  <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-  <img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
-</p>
 
 ---
 
