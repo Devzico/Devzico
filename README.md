@@ -2,6 +2,10 @@
   <img src="assets/card.png" alt="Zico, developer in Cairo" width="100%"/>
 </p>
 
+<p align="center">
+  <img src="assets/zico.svg" alt="Zico" width="420"/>
+</p>
+
 ```console
 zico@cairo:~$ whoami
 zico, developer, Cairo
@@ -49,6 +53,7 @@ when the network is gone.
 ---
 
 <p align="center">
+  <a href="https://hi.iamzico.com/learn"><img alt="Learn zico" src="https://img.shields.io/badge/Learn%20zico-iamzico.com-58a6ff?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
   <a href="https://github.com/Devzico"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-Devzico-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
   <a href="https://www.youtube.com/@iam-zico"><img alt="YouTube" src="https://img.shields.io/badge/YouTube-iam--zico-FF0000?style=for-the-badge&logo=youtube&logoColor=white"/></a>
   <a href="https://github.com/Devzico/mighter"><img alt="Mighter" src="https://img.shields.io/badge/Mighter-24%20stages-7ee787?style=for-the-badge&logo=android&logoColor=black"/></a>
