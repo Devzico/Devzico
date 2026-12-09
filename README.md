@@ -2,6 +2,13 @@
   <img src="assets/card.png" alt="Zico, developer in Cairo" width="100%"/>
 </p>
 
+<p align="center">
+  <img src="assets/char-1.png" alt="" width="140"/>
+  <img src="assets/char-2.png" alt="" width="140"/>
+  <img src="assets/char-3.png" alt="" width="140"/>
+  <img src="assets/char-4.png" alt="" width="140"/>
+</p>
+
 ```console
 zico@cairo:~$ whoami
 zico, developer, Cairo
