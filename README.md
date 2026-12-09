@@ -1,0 +1,54 @@
+<p align="center">
+  <img src="assets/banner.png" alt="Zico, Android developer" width="100%"/>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Devzico"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-Devzico-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+  <a href="https://www.youtube.com/@iam-zico"><img alt="YouTube" src="https://img.shields.io/badge/YouTube-iam--zico-FF0000?style=for-the-badge&logo=youtube&logoColor=white"/></a>
+  <a href="https://github.com/Devzico/mighter"><img alt="Mighter" src="https://img.shields.io/badge/Mighter-24%20stages-7ee787?style=for-the-badge&logo=android&logoColor=black"/></a>
+</p>
+
+```console
+zico@cairo:~$ whoami
+zico, Android developer, Cairo
+
+zico@cairo:~$ ls ~/projects
+refiq-ai   refiq-pdf   mighter   ciraft
+
+zico@cairo:~$ cat about.md
+I build Android apps for my own phone, then keep going until they feel finished:
+Arabic first, no clutter, no emoji, and everything still works when the network is gone.
+```
+
+---
+
+### What I am building
+
+| Project | What it is | Stack |
+| :-- | :-- | :-- |
+| **Refiq AI** | A floating screen share voice assistant with its own browser, in Arabic | Java, Android |
+| **Refiq PDF** | A PDF viewer and editor built around Arabic text and fonts | Java, Android |
+| **[Mighter](https://github.com/Devzico/mighter)** | A 24 stage Arabic platformer: 4 characters with perks and levels, hidden coins, endless mode | Java, Android |
+| **Ciraft** | A voxel sandbox you can build in and fly around | Java, Android |
+
+---
+
+### Tools I work with
+
+<p>
+  <img alt="Android" src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white"/>
+  <img alt="Java" src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
+  <img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white"/>
+  <img alt="Gradle" src="https://img.shields.io/badge/Gradle-02303A?style=for-the-badge&logo=gradle&logoColor=white"/>
+  <img alt="SQLite" src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white"/>
+  <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+  <img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
+</p>
+
+---
+
+<p align="center">
+  <img alt="Followers" src="https://img.shields.io/github/followers/Devzico?label=Followers&style=for-the-badge&color=58a6ff"/>
+  <img alt="Stars on Mighter" src="https://img.shields.io/github/stars/Devzico/mighter?label=Stars&style=for-the-badge&color=7ee787"/>
+  <img alt="Last commit" src="https://img.shields.io/github/last-commit/Devzico/mighter?label=Last%20commit&style=for-the-badge&color=a371f7"/>
+</p>
