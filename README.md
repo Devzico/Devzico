@@ -3,7 +3,7 @@
 </div>
 
 <div align="center">
-  <img src="assets/typing2.svg" alt="Android developer" height="32"/>
+  <img src="assets/typing2.svg" alt="Android developer" width="400" height="68"/>
 </div>
 
 <div align="center">
