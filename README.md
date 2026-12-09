@@ -58,7 +58,7 @@ keep working when the network is gone.
 <div align="center">
 
 <img alt="Followers" src="https://img.shields.io/github/followers/Devzico?label=Followers&style=for-the-badge&color=58a6ff"/>
-<img alt="Stars on Mighter" src="https://img.shields.io/github/stars/Devzico/mighter?label=Stars&style=for-the-badge&color=7ee787"/>
+<img alt="Stars" src="https://img.shields.io/badge/Stars-18-7ee787?style=for-the-badge&logo=github&logoColor=black"/>
 <img alt="Last commit" src="https://img.shields.io/github/last-commit/Devzico/mighter?label=Last%20commit&style=for-the-badge&color=a371f7"/>
 
 </div>
