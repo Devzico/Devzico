@@ -64,5 +64,5 @@ keep working when the network is gone.
 </div>
 
 <div align="center">
-  <sub>Cairo Egypt · building in the open</sub>
+  <sub> Cairo Egypt · building in the open</sub>
 </div>
