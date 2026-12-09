@@ -41,10 +41,6 @@ when the network is gone.
 
 ---
 
-<p align="center">
-  <img src="assets/fig-glasses.svg" alt="" width="95"/>
-</p>
-
 ### What I am building
 
 | Project | What it is | Stack |
