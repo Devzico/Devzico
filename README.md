@@ -46,7 +46,7 @@ keep working when the network is gone.
 | **Ciraft** | A voxel sandbox you can build in and fly around | In progress |
 
 <div align="center">
-  <img src="assets/char-hacker.svg?v=3" alt="" height="170"/>
+  <img src="assets/char-hacker.svg?v=4" alt="" height="240"/>
 </div>
 
 ### Languages and tools
